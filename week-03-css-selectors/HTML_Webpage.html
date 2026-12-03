@@ -1,11 +1,21 @@
+# Here we define our document type, in this case html
 <!DOCTYPE html>
+
+# HTML has support for many languages, in this case we are using english so we use the english language code here
+
 <html lang="en">
+
+# Here we define our header, using the UTF-8 character set. We also set up our layout of the page using the premade variables HTML uses such as device width and initial-scale. Bellow that on line 13 we set up the title and on line 14 we link our "styles.css" using the link function
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Top College Football Programs</title>
-  <link rel="stylesheet" href="CSS_Styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
+
+# This is where we start the main section of our text, using "body". "h1" tells the program to use the "header type 1" header with our selected text and then the closing "h1" Below that on line 22 we use the "ol" definition. This stands for ordered list and the items below use "li" which stands for List Item.
+
 <body>
   <h1>Top College Football Programs</h1>
 
@@ -19,6 +29,8 @@
     <li class="burnt-orange">Texas Longhorns</li>
     <li class="green-team">Notre Dame Fighting Irish</li>
   </ol>
+
+  #Here is where we define our buttons and their ID's. In this case I kept it simple with the IDs, and made sure to define it as a button using "type="button"" as well as the text used inside the button. We close the body here, and then close out the HTML file using the appropate definitions. 
 
   <button id="yes-btn" type="button">Yes</button>
   <button id="no-btn" type="button">No</button>

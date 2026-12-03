@@ -1,4 +1,4 @@
-/* Team Color Class Selectors */
+/*  These are the team color class selectors, with their colors defined below in hex values. Each one of these we use referenced in our html file. */
 .crimson-team {
   color: #9E1B32;
 }
@@ -19,7 +19,7 @@
   color: #BF5700;
 }
 
-/* Button ID Selectors */
+/* Here are our button ID selectors, defining the color inside the button and the color of the button on the outside, again using hex codes for colors. We also use the simple buttons IDs we used in the HTML page. */
 #yes-btn {
   background-color: #28A745;
   color: #FFFFFF;
