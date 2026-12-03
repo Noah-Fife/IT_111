@@ -1,0 +1,31 @@
+/* Team Color Class Selectors */
+.crimson-team {
+  color: #9E1B32;
+}
+
+.green-team {
+  color: #005030;
+}
+
+.michigan-maize {
+  color: #FFCB05;
+}
+
+.red-team {
+  color: #E41C38;
+}
+
+.burnt-orange {
+  color: #BF5700;
+}
+
+/* Button ID Selectors */
+#yes-btn {
+  background-color: #28A745;
+  color: #FFFFFF;
+}
+
+#no-btn {
+  background-color: #DC3545;
+  color: #FFFFFF;
+}
